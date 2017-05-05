@@ -1,0 +1,1 @@
+Bienvenue sur la documentation du bot discord Alfred, dans cette documentation vous trouverez toute la doc interne de l'API Alfred ainsi que quelques tutos. Mais pas maintenant car je ne l'ai pas écrite 😛
